@@ -32,6 +32,14 @@ host-suffix, pangolin-sdk-toutiao-b.com, reject
 host-suffix, gdt.qq.com, reject
 host-suffix, sigmob.cn, reject
 host-suffix, anythinktech.com, reject
+# 第三方广告 SDK 补充（百度百青藤/多盟/广告统计），住这儿等自建 App 常走这些渠道
+host-suffix, mobads.baidu.com, reject
+host-suffix, cpro.baidu.com, reject
+host-suffix, pos.baidu.com, reject
+host-suffix, adsame.com, reject
+host-suffix, admaster.com, reject
+host-suffix, admaster.com.cn, reject
+host-suffix, mmstat.com, reject
 # 高德地图广告/推广域名（活动页 page.amap.com 有正常功能，不拦）
 host-suffix, optimus-ads.amap.com, reject
 host-suffix, adiu.amap.com, reject
