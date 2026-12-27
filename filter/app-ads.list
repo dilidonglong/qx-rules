@@ -1,4 +1,5 @@
-# 酷我音乐广告域名：网络层直接拦截（不依赖 MITM，覆盖开屏/弹窗/统计上报）
+# App 广告域名网络层拦截（不依赖 MITM；酷我音乐 + 京东）
+# 酷我音乐：开屏/弹窗/统计上报
 host-suffix, rich.kuwo.cn, reject
 host-suffix, mobilead.kuwo.cn, reject
 host-suffix, ad.kuwo.cn, reject
@@ -13,3 +14,10 @@ host-suffix, kwmsg.kuwo.cn, reject
 host-suffix, kuwoyy.com, reject
 host-suffix, g.koowo.com, reject
 host-suffix, c.kuwo.cn, reject
+# 京东：广告投放/SDK/开屏素材（不影响正常购物 API）
+host-suffix, jdmob.com, reject
+host-suffix, ads.jd.com, reject
+host-suffix, mercury.jd.com, reject
+host-suffix, ccc.jd.com, reject
+host-suffix, nl.jd.com, reject
+host-suffix, nfa.jd.com, reject
