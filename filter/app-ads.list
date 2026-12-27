@@ -32,3 +32,18 @@ host-suffix, pangolin-sdk-toutiao-b.com, reject
 host-suffix, gdt.qq.com, reject
 host-suffix, sigmob.cn, reject
 host-suffix, anythinktech.com, reject
+# 高德地图广告/推广域名（活动页 page.amap.com 有正常功能，不拦）
+host-suffix, optimus-ads.amap.com, reject
+host-suffix, adiu.amap.com, reject
+host, ads.amap.com, reject
+host-suffix, logs.amap.com, reject
+host, amap-aos-info-nogw.amap.com, reject
+host, free-aos-cdn-image.amap.com, reject
+host, apiinit.amap.com, reject
+host-suffix, icloud-amap.com, reject
+# 美图秀秀广告/推广域名
+host, adui.tg.meitu.com, reject
+host, gg.meitu.com, reject
+host, tuiguang.meitu.com, reject
+host, message.meitu.com, reject
+host, stat.meitudata.com, reject
