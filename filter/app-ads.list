@@ -23,3 +23,6 @@ host-suffix, mercury.jd.com, reject
 host-suffix, ccc.jd.com, reject
 host-suffix, nl.jd.com, reject
 host-suffix, nfa.jd.com, reject
+# 腾讯音乐广告 SDK + 酷我行为数据上报（酷我属腾讯音乐系）
+host-suffix, ad.tencentmusic.com, reject
+host-suffix, mobilebasedata.kuwo.cn, reject
