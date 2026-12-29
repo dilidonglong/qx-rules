@@ -73,6 +73,22 @@ host-suffix, adash-c.ut.taobao.com, reject
 host-suffix, adashxgc.ut.taobao.com, reject
 host-suffix, adashx4yt.m.taobao.com, reject
 host-suffix, h-adashx.ut.taobao.com, reject
+# 美团/美团外卖：上报与广告域名（开屏接口在重写合并文件 wmapi reject-dict）
+host-suffix, report.meituan.com, reject
+host-suffix, analytics.meituan.net, reject
+host-suffix, wmlog.meituan.com, reject
+host-suffix, mads.meituan.com, reject
+host-suffix, dreport.meituan.net, reject
+host-suffix, d.meituan.net, reject
+host-suffix, ad.e.waimai.sankuai.com, reject
+# 抖音/今日头条系：字节广告投放与素材域名（穿山甲已有；播放/配置域名 i-lq、tnc3 等故意不拦，避免影响视频与功能）
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, ad.toutiao.com, reject
+host-suffix, dm.toutiao.com, reject
+host-suffix, adshare.toutiao.com, reject
+host-suffix, pangolin.snssdk.com, reject
+host-suffix, mcs.snssdk.com, reject
+host-suffix, dm.bytedance.com, reject
 # 腾讯音乐广告 SDK + 酷我行为数据上报（酷我属腾讯音乐系）
 host-suffix, ad.tencentmusic.com, reject
 host-suffix, mobilebasedata.kuwo.cn, reject
