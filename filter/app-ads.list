@@ -1,7 +1,8 @@
 # App 广告域名网络层拦截（不依赖 MITM；酷我音乐 + 京东）
 # 酷我音乐：开屏/弹窗/统计上报
-host-suffix, rich.kuwo.cn, reject
-host-suffix, mobilead.kuwo.cn, reject
+# 注意：rich.kuwo.cn / mobilead.kuwo.cn 故意不做网络层整拦——它们承载开屏开关接口
+# (getIOSIsHideAd/getMotor) 与 App 内签到功能，整拦会导致 App 等待超时显示兜底倒计时开屏。
+# 这两个域名由重写层精确路径规则处理（广告端点返回 {}，签到接口放行）。
 host-suffix, ad.kuwo.cn, reject
 host-suffix, deliver.kuwo.cn, reject
 host-suffix, game.kuwo.cn, reject
