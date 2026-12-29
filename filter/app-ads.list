@@ -33,6 +33,8 @@ host-suffix, adexpo.tencentmusic.com, reject
 host-suffix, adclick.tencentmusic.com, reject
 host-suffix, adcdn.tencentmusic.com, reject
 host-suffix, adcdn6.tencentmusic.com, reject
+# TME 广告通用接口（QQ音乐侧，protobuf 压缩广告）
+host-suffix, tmeadcomm.y.qq.com, reject
 # 第三方广告 SDK（穿山甲/优量汇/Sigmob/TopOn）——车来了等 App 开屏广告的投放通道，纯广告域名不影响 App 功能
 host-suffix, pangolin-sdk-toutiao.com, reject
 host-suffix, pangolin-sdk-toutiao-b.com, reject
